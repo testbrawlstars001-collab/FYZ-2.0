@@ -1,0 +1,1316 @@
+local THEME = "original"
+
+local MAIN_SCRIPTS = {
+    {"SIN DRAGON", "https://raw.githubusercontent.com/syike4/Modded-Sin-Dragon/refs/heads/main/modded%20sin%20dragon"},
+    {"Lightning Cannon", "https://raw.githubusercontent.com/syike4/Modded-lightning-cannon/refs/heads/main/modded%20lightning%20cannon"},
+    {"Gale Fighter", "https://raw.githubusercontent.com/syike4/Gale-Fighter/refs/heads/main/Gale%20fighter%20modded"},
+    {"Ban Hammer", "https://raw.githubusercontent.com/syike4/modded-ban-hammer/refs/heads/main/modded%20ban%20hammer"},
+    {"Krystal Dance", "https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Krystal%20Dance"},
+    {"Goner", "https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Goner"},
+    {"Minigun", "https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Minigun"},
+    {"Neptunian V", "https://raw.githubusercontent.com/syike4/modded-Neptunian-V/refs/heads/main/modded%20Neptunian%20V"},
+    {"Puppet Master", "https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Puppet%20Master"},
+    {"AK-47", "https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/AK-47"},
+    {"Good Cop Bad Cop", "https://raw.githubusercontent.com/syike4/modded-good-cop-bad-cop/refs/heads/main/modded%20good%20cop%20bad%20cop"},
+    {"Studio Dummy", "https://raw.githubusercontent.com/syike4/modded-studio-dummy/refs/heads/main/modded%20studio%20dummy"},
+    {"Star Glitcher", "https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Star%20Glitcher"},
+    {"Pistol", "https://raw.githubusercontent.com/syike4/modded-Pistol/refs/heads/main/modded%20pistol"},
+    {"Banisher", "https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Banisher"},
+    {"Karambit", "https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Karambit"},
+    {"Linked Sword", "https://raw.githubusercontent.com/syike4/Linked-sword-modded/refs/heads/main/modded%20linked%20sword"},
+    {"Neko", "https://raw.githubusercontent.com/syike4/modded-neko/refs/heads/main/modded%20neko"},
+    {"Sadist Genocider", "https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Sadist%20Genocider"},
+    {"Noli", "https://raw.githubusercontent.com/syike4/Modded-noli/refs/heads/main/modded%20noli"},
+    {"C00lkidd", "https://raw.githubusercontent.com/randomstring0/qwertys/refs/heads/main/qwerty2.lua"},
+    {"Ink Monster", "https://raw.githubusercontent.com/randomstring0/qwertys/refs/heads/main/qwerty6.lua"},
+    {"Fake Vr", "https://raw.githubusercontent.com/randomstring0/Qwerty/refs/heads/main/qwerty45.lua"},
+    {"HackLord", "https://raw.githubusercontent.com/syike4/Hacklord-modded/refs/heads/main/modded%20hacklord"},
+    {"StarGlitcher 2.0", "https://raw.githubusercontent.com/BloxinStud10/24-Hours/refs/heads/main/Obfuscations/StarGlitcherV1.luau"},
+    {"Pursuer", "https://raw.githubusercontent.com/syike4/Modded-pursuer/refs/heads/main/Pursuer"},
+    {"Jason", "https://gist.githubusercontent.com/MelonsStuff/6203b323781cfb0a7ad35e4e9f60e026/raw/222815c2a4f6ffe38f8ae3965f6b3640c180ab4c/Jason.lua"},
+    {"Admin Noli", "https://raw.githubusercontent.com/MelonsStuff/FEVerse/refs/heads/main/OpenSource/Admin.luau"},
+    {"Blade Ball", "https://raw.githubusercontent.com/randomstring0/Qwerty/refs/heads/main/qwerty50.lua"},
+    {"Kinetic Gun", "https://raw.githubusercontent.com/randomstring0/qwertys/refs/heads/main/qwerty23.lua"},
+    {"Minos Prime", "https://raw.githubusercontent.com/syike4/Modded-minos-prime/refs/heads/main/Minos%20prime"},
+    {"BaseBall Bat", "https://raw.githubusercontent.com/randomstring0/Qwerty/refs/heads/main/qwerty56.lua"},
+    {"KJ", "https://raw.githubusercontent.com/randomstring0/Qwerty/refs/heads/main/qwerty47.lua"},
+    {"Simple Dancer", "https://raw.githubusercontent.com/Nitro-GT/Oxide/refs/heads/main/LoadstringPerma"},
+    {"DubStep", "https://raw.githubusercontent.com/BloxinStud10/24-Hours/refs/heads/main/Obfuscations/DubstepGun.luau"},
+    {"Terraprisma", "https://raw.githubusercontent.com/randomstring0/Qwerty/refs/heads/main/qwerty54.lua"},
+    {"Tenna", "https://raw.githubusercontent.com/IMSOSIGMA12/Tenna/refs/heads/main/TvTime"},
+    {"List of forsaken characters", "https://api.luarmor.net/files/v3/loaders/b30aae8f2ef544de8c9d1f8b849e6bdb.lua"},
+    {"Motorcycle", "https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Motorcycle"},
+    {"FE Sniper", "https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Sniper"},
+    {"FlameThrower", "https://raw.githubusercontent.com/randomstring0/load/refs/heads/main/flame"},
+    {"John Doe", "https://raw.githubusercontent.com/MelonsStuff/FEVerse/refs/heads/main/OpenSource/John%20Doe.luau"},
+    {"Uh reanimate", "https://raw.githubusercontent.com/STEVE-916-create/Uhhhhhh/main/source/reanim.lua"},
+    {"Operator", "https://raw.githubusercontent.com/MelonsStuff/FEVerse/refs/heads/main/OpenSource/Operator.luau"},
+    {"Doombringer", "https://rawscripts.net/raw/UP-Just-a-baseplate.-Fe-Doombringer-by-Melonscripter-112145"},
+}
+
+local RIG_SECTIONS = {
+    {name = "BLACK RIG", items = {
+        {"Black Classic Head", "14160471787"},
+        {"Torso Extension", "138364679836274"},
+        {"Black Left Arm", "85392395166623"},
+        {"Black Right Arm", "131385506535381"},
+        {"Black Left Leg", "106249329428811"},
+        {"Black Right Leg", "129462518582032"},
+    }},
+    {name = "WHITE RIG", items = {
+        {"Classic White Head", "14157139555"},
+        {"White Torso", "128948172708607"},
+        {"White Left Arm", "102599402682100"},
+        {"White Right Arm", "82942681251131"},
+        {"White Left Leg", "140395948277978"},
+        {"White Right Leg", "90960046381276"},
+    }},
+    {name = "NOOB RIG", items = {
+        {"Noob Head", "14157137406"},
+        {"Noob Torso", "95290698984301"},
+        {"Left Noob Arm", "84451219120140"},
+        {"Right Noob Arm", "72292903231768"},
+        {"Noob Left Leg", "108186273151388"},
+        {"Noob Right Leg", "139904067056008"},
+    }},
+    {name = "UPDATED RIG", items = {
+        {"Hammer Head (Torso)", "90788603154080"},
+        {"Literal Hammer Head White (Left Arm)", "87291559615126"},
+        {"Thin Hammer Head White (Right Arm)", "128893482026011"},
+        {"Thin Hammer Head Black (Left Leg)", "120111604252410"},
+        {"Literal Hammer Head Black (Right Leg)", "88886554182275"},
+    }},
+    {name = "RANDOM RIG", items = {
+        {"Black Fluffy Fur Body (Torso)", "13779879140"},
+        {"Extra Left hand moving Blocky white (Left Arm R15)", "12344545199"},
+        {"Extra Right hand m (Right Arm R15)", "12344591101"},
+        {"Rectangle Head (Leg)", "11159410305"},
+    }},
+    {name = "TACTICAL RIG", items = {
+        {"Tactical FAST Helmet with Ski Mask", "125982161468489"},
+        {"Tactical Assault Goggles", "8263401404"},
+        {"Raised Black Tactical NVGs Blue", "88987042237177"},
+        {"Lowered Black Tactical NVGs Blue", "129711776642460"},
+        {"Tactical Railed TacCom V Headset", "14807869440"},
+        {"Tactical Rochanix Glove Black L", "127494162958804"},
+        {"Tactical Rochanix Glove Black R", "95907380638398"},
+        {"Heavy Tactical Pouch Vest", "86465154221096"},
+        {"CCG Sleeve Left", "108481194906069"},
+        {"CCG Sleeve Right", "116720376142204"},
+    }},
+    {name = "BIG HAT RIG", items = {
+        {"Big torso", "118799338103138"},
+        {"Big left arm", "101379144205559"},
+        {"Big right arm", "132416515427938"},
+        {"Big left leg", "121360936156823"},
+        {"Big right leg", "80628080423002"},
+        {"Big head", "107852478332182"},
+    }},
+    {name = "IMMORTALITY LORD RIG", items = {
+        {"Head", "17375337078"},
+        {"Torso", "17270178857"},
+        {"Left Arm", "17270001635"},
+        {"Right Arm", "17269952801"},
+        {"Left Leg", "17269983359"},
+        {"Right Leg", "17269998373"},
+        {"Left Wing", "17270231731"},
+        {"Right Wing", "17270225913"},
+        {"Sword Part 1", "17326812233"},
+        {"Sword Part 2", "17326800544"},
+    }},
+    {name = "ONYX HATS", items = {
+        {"Black Feather Void Wings", "6472661790"},
+        {"R6 Worn Arm Bandages Glove Black", "115946086901617"},
+        {"Black Torso", "138364679836274"},
+        {"White Left Arm", "102599402682100"},
+        {"White Right Arm", "82942681251131"},
+        {"White Left Leg", "140395948277978"},
+        {"White Right Leg", "90960046381276"},
+    }},
+}
+
+local HAT_SECTIONS = {
+    {name = "C00LKIDD ITEMS", items = {
+        {"White Block for throwing block", "12383790958"},
+        {"Glitched dummy for ability", "98099894849025"},
+    }},
+    {name = "NOLI ITEMS", items = {
+        {"Noli star for nova", "74013526892143"},
+        {"Glitched dummy for ability", "98099894849025"},
+        {"Noli crown", "126461620175785"},
+    }},
+    {name = "BLACK LIGHTNING CANNON", items = {
+        {"Black cannon part P1", "117311153426168"},
+        {"Black cannon part P2", "116940095199813"},
+        {"BLACK HEAD", "135845211993815"},
+        {"BLACK HAIR", "16630147"},
+        {"TORSO", "138364679836274"},
+        {"LEFT ARM", "85392395166623"},
+        {"RIGHT ARM", "131385506535381"},
+        {"LEFT LEG", "106249329428811"},
+        {"RIGHT LEG", "129462518582032"},
+        {"Bullet", "4504231783"},
+        {"Spring Fairy", "150381051"},
+    }},
+    {name = "WHITE LIGHTNING CANNON", items = {
+        {"White cannon P1", "136055191177936"},
+        {"White cannon P2", "126145101810389"},
+        {"WHITE HEAD", "111672581230926"},
+        {"TORSO", "128948172708607"},
+        {"LEFT ARM", "102599402682100"},
+        {"RIGHT ARM", "82942681251131"},
+        {"LEFT LEG", "140395948277978"},
+        {"RIGHT LEG", "90960046381276"},
+        {"Bullet", "4504231783"},
+        {"Spring Fairy", "150381051"},
+    }},
+    {name = "Neptunian V", items = {
+        {"Void Large Sword", "5268602207"},
+        {"Demon God Sword", "5316479641"},
+        {"Rainbow God Sword", "5316539421"},
+        {"Holloween Sword", "5699795428"},
+        {"Aurora Sword", "5316549755"},
+        {"Corrupt Lord Sword", "5268710380"},
+        {"Toxic Lord Sword", "5268720002"},
+        {"Golden Demonic GreatSword", "4794315940"},
+        {"Demonic Greatsword", "4315489767"},
+        {"Corrupt Demonic Greatsword", "4506945409"},
+        {"Frozen Demonic Greatsword", "4458601937"},
+    }},
+    {name = "AK-47", items = {
+        {"Eminence White Purple", "14847744375"},
+        {"Bullet", "4504231783"},
+    }},
+    {name = "Normal BanHammer", items = {
+        {"Normal BanHammer", "15427288323"},
+        {"Rainbow BanHammer", "15548353353"},
+        {"Blue BanHammer", "15548329516"},
+        {"Black BanHammer", "15548314241"},
+        {"Red BanHammer", "15548317357"},
+        {"Pink BanHammer", "15548348256"},
+        {"White BanHammer", "15548324701"},
+        {"Golden BanHammer", "15582048618"},
+        {"Epic Face BanHammer", "15548350762"},
+        {"Illumina BanHammer", "15548332386"},
+    }},
+    {name = "Classic Linked", items = {
+        {"Linked Sword", "14775039887"},
+        {"Baller Head", "11480029711"},
+        {"Rocket Launcher", "12402087358"},
+        {"Bomb Hat", "15925628459"},
+    }},
+    {name = "MiniGun", items = {
+        {"Type-9000-MiniGun", "6775268462"},
+        {"Double MiniGun", "15360521799"},
+        {"Green MiniGun", "17598434795"},
+        {"Orange MiniGun", "17598212551"},
+        {"Pixel MiniGun (RED)", "17174236857"},
+        {"Normal Pixel MiniGun", "17382649150"},
+        {"Bullet", "4504231783"},
+    }},
+    {name = "Puppet Master", items = {
+        {"Noob Doll", "15222706412"},
+        {"Normal Doll", "10928635418"},
+        {"Neko Doll", "18133579816"},
+        {"Shy Purple Anime Doll", "15489065122"},
+        {"Hair w/ Hat", "17100974890"},
+        {"Creepy Glare Mask", "7394540066"},
+        {"Black Knife", "14132341804"},
+        {"Red Knife", "7170689370"},
+        {"Purple Knife", "7170800750"},
+        {"Yellow Knife", "7170685020"},
+        {"White Knife", "7170680556"},
+        {"Match Lighter", "15995270436"},
+        {"Black Vintage Lighter", "18592935983"},
+        {"Red Magic Ring", "13724337704"},
+        {"Poison Magic Ring", "13745947080"},
+        {"Shadow Magic Ring", "13491263026"},
+        {"Rainbow Magic Ring", "13492627277"},
+        {"Glass Magic Ring", "13803062999"},
+        {"Fire Magic Ring", "13489994318"},
+    }},
+    {name = "Good Cop Bad Cop", items = {
+        {"Blue Baton", "12978620178"},
+        {"Normal Baton", "12980424553"},
+        {"Red Baton", "12979137927"},
+        {"Orange Baton", "12980340684"},
+        {"Normal Baton 2", "8590591043"},
+        {"Emerald Gun", "14561260228"},
+        {"Blue Gun", "12830343073"},
+        {"Bullet", "4504231783"},
+    }},
+    {name = "Neko", items = {
+        {"Prop Knife Kawaii P1", "14132081157"},
+        {"Prop Knife Kawaii P2", "14132338037"},
+        {"Pink Prop Knife Two P1", "10928981782"},
+        {"Pink Prop Knife Two P2", "10928777338"},
+        {"Pink Prop Knife Three P1", "12713501445"},
+        {"Pink Prop Knife Three P2", "12713533733"},
+        {"White Ball P1 (Boob)", "5645497792"},
+        {"White Ball P2 (Boob)", "5645498661"},
+        {"Black Ball P1 (Boob)", "13760253770"},
+        {"Black Ball P2 (Boob)", "14852217948"},
+    }},
+    {name = "GONER", items = {
+        {"Goner Head", "17770317484"},
+        {"Goner Blade P1", "17771175724"},
+        {"Goner Blade P2", "17835236579"},
+        {"Goner Left Arm Spikes", "17822749561"},
+        {"Goner Right Arm Spikes", "17822722698"},
+        {"Goner Back Spikes", "17772174303"},
+        {"TORSO", "138364679836274"},
+        {"LEFT ARM", "85392395166623"},
+        {"RIGHT ARM", "131385506535381"},
+        {"LEFT LEG", "106249329428811"},
+        {"RIGHT LEG", "129462518582032"},
+    }},
+    {name = "Banisher", items = {
+        {"Heavy Pulse Rifle", "5164517317"},
+        {"Heavy Pulse Rifle 2.0", "5164509129"},
+        {"RailGun", "4623059912"},
+        {"Bullet", "4504231783"},
+    }},
+    {name = "Pistol", items = {
+        {"Green Revolver", "12830351516"},
+        {"Blue Revolver", "12830338562"},
+        {"Ancient Plasma Pistol", "11694545311"},
+        {"Bullet", "4504231783"},
+    }},
+    {name = "SIN DRAGON", items = {
+        {"Dragon Head P1", "111793953309477"},
+        {"Dragon Head P2", "113048125789248"},
+        {"Small Dragon Claw 1", "117186631495734"},
+        {"Small Dragon Claw 2", "132770514241770"},
+        {"Aura Effect", "16755111087"},
+        {"Beam", "4504231783"},
+        {"Cursed Flames (Smoke Effect)", "3756389957"},
+        {"Black Throw Block", "17323578884"},
+        {"Big Ice Block", "75890379137033"},
+        {"Dragon Claw Black", "10238814782"},
+        {"Dragon Claw White", "10239245976"},
+    }},
+    {name = "HACKLORD ITEMS", items = {
+        {"HackLord Sword on back", "106895658225908"},
+        {"HackLord Shirt one", "116480972579936"},
+        {"HackLord Casket", "135410154517249"},
+        {"HackLord Crown", "105433204930926"},
+        {"HackLord Face", "137808231808447"},
+        {"HackLord Left Arm", "110693960146571"},
+        {"HackLord Right Arm", "138934488961238"},
+        {"HackLord Torso", "84452359312672"},
+        {"Main HackLord sword", "112311161810826"},
+        {"HackLord Dummy", "123845356193764"},
+        {"HackLord Left Leg", "106249329428811"},
+        {"HackLord Right Leg", "129462518582032"},
+        {"The Erlking Greatsword V2", "18972529464"},
+        {"Void Titan Greatsword", "11460084205"},
+        {"Black Sword", "96606079405209"},
+        {"Big Greatsword", "131348586827675"},
+        {"Biggest Greatsword", "76313018969279"},
+        {"Void Evil Knight Greatsword", "11495244307"},
+        {"Purple GreatSword", "4506945409"},
+        {"Cyan GreatSword", "4458601937"},
+        {"DarkHeart Sword", "102043780869380"},
+        {"GhostWalker Sword", "91026685566277"},
+        {"Classic Sword", "78396622993231"},
+        {"Katana Sword", "16315380517"},
+        {"Golden Sword", "11330989470"},
+        {"God Sword", "18806029251"},
+        {"1x1x1x1 Sword", "118009299022227"},
+        {"HackLord Sword 2", "121290673270759"},
+        {"Halloween Black Moon Witch Backdrop", "80979029181126"},
+        {"Crescent sigilism moon", "87110799539894"},
+        {"Blue Ornate Moon Background", "10971858125"},
+        {"White Ornate Moon Background", "12332919426"},
+        {"Hotdog Suit", "5028584774"},
+        {"Banana Suit", "4962552589"},
+        {"Iron Coffin", "15230527145"},
+        {"Coffin", "135731544879121"},
+        {"Erlking Coffin", "118644874678351"},
+        {"Wild Hunt Heathcliffs Coffin", "18999927321"},
+        {"HackLord Head", "104601744330910"},
+    }},
+    {name = "STARGLITCHER 2.0 ITEMS", items = {
+        {"Star glitcher sword one item id", "5316479641"},
+        {"Star glitcher two item id", "5316539421"},
+        {"Star glitcher three item id", "5316549755"},
+        {"Star glitcher four item id", "5699795428"},
+    }},
+    {name = "PURSUER ITEMS", items = {
+        {"Pursuer Dummy glichted", "98099894849025"},
+        {"Pursuer head", "105174490519943"},
+        {"Pursuer sword one", "94622218233849"},
+        {"Pursuer sword two", "93396547702776"},
+        {"TORSO", "138364679836274"},
+        {"LEFT ARM", "85392395166623"},
+        {"RIGHT ARM", "131385506535381"},
+        {"LEFT LEG", "106249329428811"},
+        {"RIGHT LEG", "129462518582032"},
+        {"Minecraft Diamond Sword", "18566246244"},
+        {"White Pumpkin Diamond Axe", "140088091435468"},
+        {"Forsaken TOON sword", "96343269446448"},
+        {"Red Real Knife", "13791877812"},
+        {"Undyne Spear of Justice", "135594174508502"},
+        {"DarkHeart P1", "18877079510"},
+        {"DarkHeart P2", "14775020059"},
+        {"Kris Sword P1", "131895494199007"},
+        {"Kris Sword P2", "80425865712106"},
+        {"PvZ Zombie CutOut", "132111438882232"},
+        {"Birthday Pinata Buddy", "18100924519"},
+        {"Skeleton Bear White", "70399600466603"},
+        {"Undertale Papyrus Cutout", "115797927844321"},
+        {"Extra Shedletsky Dummy", "117662564986871"},
+    }},
+    {name = "JASON ITEMS", items = {
+        {"Two Time buddy", "138480343439270"},
+        {"Fire axe", "5555611932"},
+        {"Red Chainsaw Sword", "14952103037"},
+        {"Jason mask", "103821169902048"},
+        {"Penguin", "8275940644"},
+        {"Eraser Cat", "89788338095437"},
+        {"Jason Vorhees Machete", "106118632964784"},
+        {"DOOM Chainsaw", "89661258615392"},
+        {"DOOM Sword Crucible", "111163795354946"},
+    }},
+    {name = "ADMIN NOLI ITEMS", items = {
+        {"Tesseract Void Cube", "126174506610997"},
+        {"Noli YAAI Tab Forsaken", "79778797065018"},
+        {"Noli's Star/Nova (Forsaken)", "107375989698675"},
+        {"Admin Noli Command Block", "138094177071382"},
+        {"Devesto's F3X Forsaken/Die of Death Waist/Holdable", "89392828628286"},
+        {"Noli Red Room Curse Cursor Forsaken", "81135739703341"},
+        {"Noli Umbra Eye Forsaken", "75152516777442"},
+        {"R6 Noli Holdable Right Star | Forsaken", "107316507359032"},
+        {"[R6] Left Holdable Bloxy Cola", "18427767574"},
+    }},
+    {name = "BLADE BALL ITEMS", items = {
+        {"Ball", "6685365462"},
+        {"Blade", "15997771866"},
+        {"Cyrstal", "4504231783"},
+    }},
+    {name = "KINETIC GUN ITEMS", items = {
+        {"Gun", "17163596085"},
+        {"Bullet", "4504231783"},
+    }},
+    {name = "BASEBALL BAT ITEMS", items = {
+        {"Baseball Bat", "12433640377"},
+    }},
+    {name = "KJ ITEMS", items = {
+        {"KJ Head", "17309357457"},
+    }},
+    {name = "DUBSTEP ITEMS", items = {
+        {"DubStep Gun Bass Cannon", "137063455124987"},
+        {"RailGun", "4623059912"},
+        {"Green RailGun", "16027125555"},
+        {"Red RailGun", "15360496421"},
+        {"Blue RailGun", "15360499581"},
+        {"Black Shark Gun", "14843532359"},
+        {"Olive Cannon", "16027138639"},
+        {"Snow Hunter Gun", "6113437566"},
+        {"Desert Pulse Rifle", "4933301463"},
+        {"Divine CannonBlade", "6411973956"},
+        {"Demonic CannonBlade", "6411969239"},
+        {"Bullet", "4504231783"},
+        {"Purple Aura", "16755111087"},
+        {"White Aura", "16755121565"},
+        {"Blue Aura", "16755106041"},
+        {"Red Aura", "16755118407"},
+        {"Green Aura", "16755106840"},
+    }},
+    {name = "TERRAPRISMA ITEMS", items = {
+        {"Yellow Gold Neon Sword", "75133535004735"},
+        {"Purple Neon Sword", "124711435393884"},
+        {"Rainbow Neon Sword", "84513687194285"},
+        {"Guest 1337 hair (Forsaken)", "451221329"},
+        {"Guest 1337 Face (Forsaken)", "86428143832034"},
+        {"Two Time Head (Forsaken)", "107288061390975"},
+        {"Two Time Halo (Forsaken)", "84346928233610"},
+        {"Two Time Hair (Forsaken)", "115418223085183"},
+        {"Two Time Tail (Forsaken)", "112771394318199"},
+        {"Two Time Dagger (Forsaken)", "128948918758251"},
+        {"Taph Hoodie (Forsaken)", "107747446704196"},
+        {"1x1x1x1 Head (Forsaken)", "101713423267650"},
+        {"1x1x1x1 Torso (Forsaken)", "115389538792135"},
+        {"1x1x1x1 Crown (Forsaken)", "101434927270467"},
+        {"1x1x1x1 Sword (Forsaken)", "89549568817833"},
+        {"John Doe Arm (Forsaken)", "84526414637736"},
+        {"John Doe Claw (Forsaken)", "77880339772331"},
+        {"John Doe Face (Forsaken)", "101906857191395"},
+        {"Noli Head (Forsaken)", "125055495409583"},
+    }},
+    {name = "MOTORCYCLE ITEMS", items = {
+        {"Black Rider Motorcycle", "17465366506"},
+        {"Red Motorcycle", "11762093348"},
+        {"Black Motorcycle", "11354413365"},
+        {"Atomic Prussian Bike", "5063566353"},
+        {"Flame Mohawk", "191101707"},
+        {"Cartoony Flame Head", "5553390730"},
+        {"Tactical Front SMG (BLUE)", "14556054644"},
+        {"Tactical Front SMG (PINK)", "14556020572"},
+        {"Pink Slimy SMG", "129290233039998"},
+        {"UZI", "18209672127"},
+        {"Elemental Crystal Golem Shoulder Rock (Bullet)", "4504231783"},
+    }},
+    {name = "FE SNIPER", items = {
+        {"Halloween Camo Sniper Rifle", "14776099541"},
+        {"Bullet", "4504231783"},
+    }},
+    {name = "FLAMETHOWER", items = {
+        {"Flamethrower", "13745241879"},
+        {"Flaming Mohawk", "191101707"},
+    }},
+    {name = "STUDIO DUMMY", items = {
+        {"White Sinister Pumpkin", "17565823261"},
+    }},
+    {name = "OPERATOR ITEMS", items = {
+        {"Kitchen Knife", "15462491048"},
+        {"Blox Rifle 3000", "5133889404"},
+        {"Hunter Knife", "115749500764149"},
+        {"Pixel Assault Rifle", "5858232880"},
+        {"Basic Karambit Knife Shadow Style", "15373591365"},
+        {"Black Rose Rifle", "18539166974"},
+        {"Knife", "14967839572"},
+        {"Pixel SCAR Rifle", "15034822939"},
+        {"Survival Knife on Waist Right", "139300665699045"},
+        {"Pixel Combat Rifle", "15034807966"},
+    }},
+    {name = "DOOMBRINGER ITEMS", items = {
+        {"Mr Doombringers Forsaken Hat", "70932738447592"},
+        {"Doombringers Hammer Forsaken", "104359588159092"},
+        {"FORSAKEN MR DOOMBRINGERs Hammer", "80781281052667"},
+        {"Yellow Cartoony Hammer", "104102970261573"},
+        {"Red Neon Hammer Of Star", "89543314936243"},
+        {"Cesuss Hammer", "114684497524142"},
+    }},
+    {name = "JOHN DOE ITEMS", items = {
+        {"Cursed John Doe Heart", "98612293654739"},
+        {"Cursed Torso", "123121449935077"},
+        {"John Doe Cursed Arm", "84526414637736"},
+        {"Cursed Claw", "77880339772331"},
+        {"John Doe Face", "101906857191395"},
+    }},
+}
+
+----------------------------------------------------------------
+-- Services / outils
+----------------------------------------------------------------
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+local UserInputService = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local TextChatService = game:GetService("TextChatService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local LocalPlayer = Players.LocalPlayer
+local genv = (getgenv and getgenv()) or _G
+
+local THEMES = {
+    -- noir / blanc, comme l'interface d'origine
+    original = {
+        base = Color3.fromRGB(80, 80, 80), dark = Color3.fromRGB(0, 0, 0),
+        stroke = Color3.fromRGB(100, 100, 100), shadow = Color3.fromRGB(80, 80, 80),
+        selBg = Color3.fromRGB(255, 255, 255), selStroke = Color3.fromRGB(220, 220, 220),
+        selShadow = Color3.fromRGB(255, 255, 255), selGrad = Color3.fromRGB(200, 200, 200),
+        text = Color3.fromRGB(255, 255, 255), selText = Color3.fromRGB(0, 0, 0),
+        boxTop = Color3.fromRGB(120, 120, 120), boxMid = Color3.fromRGB(80, 80, 80), boxLow = Color3.fromRGB(40, 40, 40),
+        thumb = Color3.fromRGB(60, 60, 60),
+    },
+    -- meme interface en bleu neon
+    bleu = {
+        base = Color3.fromRGB(0, 70, 160), dark = Color3.fromRGB(0, 0, 0),
+        stroke = Color3.fromRGB(0, 170, 255), shadow = Color3.fromRGB(0, 120, 255),
+        selBg = Color3.fromRGB(0, 200, 255), selStroke = Color3.fromRGB(140, 235, 255),
+        selShadow = Color3.fromRGB(0, 200, 255), selGrad = Color3.fromRGB(0, 140, 255),
+        text = Color3.fromRGB(255, 255, 255), selText = Color3.fromRGB(0, 15, 40),
+        boxTop = Color3.fromRGB(0, 100, 200), boxMid = Color3.fromRGB(0, 70, 160), boxLow = Color3.fromRGB(0, 35, 80),
+        thumb = Color3.fromRGB(0, 50, 110),
+    },
+}
+local T = THEMES[THEME] or THEMES.original
+
+local function tween(obj, time, props)
+    TweenService:Create(obj, TweenInfo.new(time, Enum.EasingStyle.Quad, Enum.EasingDirection.InOut), props):Play()
+end
+
+local function sendToChat(msg)
+    if TextChatService.ChatVersion == Enum.ChatVersion.TextChatService then
+        local channel = TextChatService.TextChannels:FindFirstChild("RBXGeneral")
+        if channel then channel:SendAsync(msg) end
+    else
+        local events = ReplicatedStorage:FindFirstChild("DefaultChatSystemChatEvents")
+        if events then events.SayMessageRequest:FireServer(msg, "All") end
+    end
+end
+
+-- "-gh id1 id2 id3 ..." en un seul message (coupe a 190 caracteres). Rigs ET objets = -gh.
+local function equipIds(ids, prefix)
+    prefix = prefix or "-gh "
+    local currentMsg = prefix
+    for _, id in ipairs(ids) do
+        local idStr = tostring(id)
+        if string.len(currentMsg) + string.len(idStr) + 1 > 190 then
+            sendToChat(currentMsg)
+            task.wait(0.4)
+            currentMsg = prefix .. idStr .. " "
+        else
+            currentMsg = currentMsg .. idStr .. " "
+        end
+    end
+    if currentMsg ~= prefix then sendToChat(currentMsg) end
+end
+
+local function copyText(s)
+    if setclipboard then setclipboard(s) return true end
+    return false
+end
+
+local function runScript(url)
+    local ok, src = pcall(function() return game:HttpGet(url) end)
+    if not ok or type(src) ~= "string" or #src == 0 then
+        warn("[Onyx Hub] Telechargement impossible : " .. tostring(url))
+        return false
+    end
+    local fn, err = loadstring(src)
+    if not fn then
+        warn("[Onyx Hub] Erreur de compilation : " .. tostring(err))
+        return false
+    end
+    local ran, runErr = pcall(fn)
+    if not ran then warn("[Onyx Hub] Erreur a l'execution : " .. tostring(runErr)) end
+    return ran
+end
+
+----------------------------------------------------------------
+-- ScreenGui + echelle automatique (PC / telephone)
+----------------------------------------------------------------
+local parentGui = (gethui and gethui()) or game:GetService("CoreGui")
+do
+    local old = parentGui:FindFirstChild("OnyxHubUI")
+    if old then old:Destroy() end
+end
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "OnyxHubUI"
+gui.ResetOnSpawn = false
+gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+gui.DisplayOrder = 2147483647
+gui.IgnoreGuiInset = true
+if not pcall(function() gui.Parent = parentGui end) then
+    gui.Parent = LocalPlayer:WaitForChild("PlayerGui")
+end
+
+local uiScale = Instance.new("UIScale")
+uiScale.Parent = gui
+local function updateScale()
+    local cam = workspace.CurrentCamera
+    local vp = cam and cam.ViewportSize or Vector2.new(1280, 720)
+    uiScale.Scale = math.clamp(math.min(vp.X / 720, vp.Y / 780), 0.4, 1)
+end
+updateScale()
+if workspace.CurrentCamera then
+    workspace.CurrentCamera:GetPropertyChangedSignal("ViewportSize"):Connect(updateScale)
+end
+
+----------------------------------------------------------------
+-- Fabrique de boutons au style Onyx (ombre + degrade + contour)
+----------------------------------------------------------------
+local SHADOW_IMG = "rbxassetid://6014261993"
+local function makeShadow(parent, color, size, pos, z)
+    local s = Instance.new("ImageLabel")
+    s.BackgroundTransparency = 1
+    s.Image = SHADOW_IMG
+    s.ImageColor3 = color
+    s.ImageTransparency = 0.5
+    s.ScaleType = Enum.ScaleType.Slice
+    s.SliceCenter = Rect.new(49, 49, 450, 450)
+    s.Size = size
+    s.Position = pos
+    s.ZIndex = z
+    s.Parent = parent
+    return s
+end
+
+local function newButton(parent, size, pos, text, textSize, shadowSize, shadowPos, z, opts)
+    opts = opts or {}
+    local b = {}
+    b.shadow = makeShadow(parent, T.shadow, shadowSize, shadowPos, z)
+
+    local frame = Instance.new("Frame")
+    frame.Size = size
+    frame.Position = pos
+    frame.BackgroundColor3 = T.base
+    frame.BorderSizePixel = 0
+    frame.ZIndex = z + 1
+    frame.Parent = parent
+    local corner = Instance.new("UICorner")
+    corner.CornerRadius = UDim.new(0, opts.radius or 12)
+    corner.Parent = frame
+    local grad = Instance.new("UIGradient")
+    grad.Color = ColorSequence.new(T.base, T.dark)
+    grad.Rotation = 90
+    grad.Parent = frame
+    local stroke = Instance.new("UIStroke")
+    stroke.Thickness = 1.5
+    stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+    stroke.Color = T.stroke
+    stroke.Transparency = 0.4
+    stroke.Parent = frame
+
+    local label = Instance.new("TextLabel")
+    label.Size = opts.left and UDim2.new(1, -10, 1, 0) or UDim2.new(1, 0, 1, 0)
+    label.Position = opts.left and UDim2.new(0, 5, 0, 0) or UDim2.new(0, 0, 0, 0)
+    label.BackgroundTransparency = 1
+    label.Text = text
+    label.TextColor3 = T.text
+    label.TextTransparency = 0.2
+    label.Font = Enum.Font.GothamBold
+    label.TextSize = textSize
+    label.TextXAlignment = opts.left and Enum.TextXAlignment.Left or Enum.TextXAlignment.Center
+    label.TextTruncate = Enum.TextTruncate.AtEnd
+    label.ZIndex = z + 2
+    label.Parent = frame
+
+    local button = Instance.new("TextButton")
+    button.Size = UDim2.new(1, 0, 1, 0)
+    button.BackgroundTransparency = 1
+    button.Text = ""
+    button.ZIndex = z + 3
+    button.Parent = frame
+
+    b.frame, b.label, b.button = frame, label, button
+    function b.set(selected, t)
+        t = t or 0.4
+        tween(frame, t, {BackgroundColor3 = selected and T.selBg or T.base})
+        tween(stroke, t, {Color = selected and T.selStroke or T.stroke})
+        tween(b.shadow, t, {ImageColor3 = selected and T.selShadow or T.shadow})
+        tween(label, t, {TextColor3 = selected and T.selText or T.text})
+        grad.Color = selected and ColorSequence.new(T.selBg, T.selGrad) or ColorSequence.new(T.base, T.dark)
+    end
+    return b
+end
+
+-- Deplacement par glisser (poignee -> cible)
+local function makeDraggable(handle, target, onMove)
+    local dragging, dragInput, dragStart, startPos
+    handle.InputBegan:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+            dragging, dragStart, startPos = true, input.Position, target.Position
+            input.Changed:Connect(function()
+                if input.UserInputState == Enum.UserInputState.End then dragging = false end
+            end)
+        end
+    end)
+    handle.InputChanged:Connect(function(input)
+        if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+            dragInput = input
+        end
+    end)
+    UserInputService.InputChanged:Connect(function(input)
+        if input == dragInput and dragging then
+            local d = (input.Position - dragStart) / uiScale.Scale
+            target.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + d.X, startPos.Y.Scale, startPos.Y.Offset + d.Y)
+            if onMove then onMove() end
+        end
+    end)
+    return function() return dragging end
+end
+
+-- Petite notification en haut a droite
+local toast
+local function notify(text)
+    if toast then toast:Destroy() end
+    toast = Instance.new("Frame")
+    toast.Size = UDim2.new(0, 230, 0, 44)
+    toast.Position = UDim2.new(1, -250, 0, 20)
+    toast.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+    toast.BackgroundTransparency = 1
+    toast.BorderSizePixel = 0
+    toast.Parent = gui
+    local c = Instance.new("UICorner") c.CornerRadius = UDim.new(0, 12) c.Parent = toast
+    local s = Instance.new("UIStroke") s.Thickness = 1.5 s.Color = T.stroke s.Transparency = 1 s.ApplyStrokeMode = Enum.ApplyStrokeMode.Border s.Parent = toast
+    local l = Instance.new("TextLabel")
+    l.Size = UDim2.new(1, -16, 1, 0)
+    l.Position = UDim2.new(0, 8, 0, 0)
+    l.BackgroundTransparency = 1
+    l.Text = text
+    l.TextColor3 = T.text
+    l.TextTransparency = 1
+    l.Font = Enum.Font.GothamBold
+    l.TextSize = 13
+    l.TextTruncate = Enum.TextTruncate.AtEnd
+    l.Parent = toast
+    local mine = toast
+    tween(toast, 0.3, {BackgroundTransparency = 0.2})
+    tween(s, 0.3, {Transparency = 0.4})
+    tween(l, 0.3, {TextTransparency = 0})
+    task.delay(3, function()
+        if mine.Parent then
+            tween(mine, 0.4, {BackgroundTransparency = 1})
+            tween(s, 0.4, {Transparency = 1})
+            tween(l, 0.4, {TextTransparency = 1})
+            task.delay(0.5, function() mine:Destroy() end)
+        end
+    end)
+end
+
+----------------------------------------------------------------
+-- Fenetre principale (650 x 700)
+----------------------------------------------------------------
+local main = Instance.new("CanvasGroup")
+main.Name = "MainFrame"
+main.Size = UDim2.new(0, 650, 0, 700)
+main.Position = UDim2.new(0.5, -325, 0.5, -350)
+main.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+main.BackgroundTransparency = 0.2
+main.BorderSizePixel = 0
+main.GroupTransparency = 1
+main.Visible = false
+main.Parent = gui
+do local c = Instance.new("UICorner") c.CornerRadius = UDim.new(0, 12) c.Parent = main end
+
+local mainShadow = makeShadow(gui, Color3.fromRGB(0, 0, 0), UDim2.new(0, 700, 0, 750), main.Position, 0)
+mainShadow.ImageTransparency = 0.15
+mainShadow.Visible = false
+local function syncShadow()
+    mainShadow.Position = UDim2.new(main.Position.X.Scale, main.Position.X.Offset - 25, main.Position.Y.Scale, main.Position.Y.Offset - 25)
+end
+syncShadow()
+
+-- Etoiles qui flottent doucement
+local stars = {}
+for i = 1, 30 do
+    local d = Instance.new("Frame")
+    d.Size = UDim2.new(0, 4, 0, 4)
+    d.Position = UDim2.new(math.random(), 0, math.random(), 0)
+    d.BackgroundColor3 = T.selBg
+    d.BackgroundTransparency = 0.75 + math.random() * 0.2
+    d.BorderSizePixel = 0
+    d.ZIndex = 0
+    d.Parent = main
+    local c = Instance.new("UICorner") c.CornerRadius = UDim.new(1, 0) c.Parent = d
+    table.insert(stars, {f = d, sy = 0.02 + math.random() * 0.04, sx = (math.random() - 0.5) * 0.01, sway = math.random() * 100})
+end
+
+-- En-tete : logo + titre
+do
+    local logo = Instance.new("ImageLabel")
+    logo.Size = UDim2.new(0, 60, 0, 60)
+    logo.Position = UDim2.new(0, 10, 0, 15)
+    logo.BackgroundTransparency = 1
+    logo.Image = "rbxassetid://127836636930596"
+    logo.ScaleType = Enum.ScaleType.Fit
+    logo.Parent = main
+    local c = Instance.new("UICorner") c.CornerRadius = UDim.new(0, 8) c.Parent = logo
+
+    local title = Instance.new("TextLabel")
+    title.Size = UDim2.new(0, 150, 0, 60)
+    title.Position = UDim2.new(0, 80, 0, 15)
+    title.BackgroundTransparency = 1
+    title.Text = "Onyx Hub"
+    title.TextColor3 = Color3.fromRGB(255, 255, 255)
+    title.TextTransparency = 0.3
+    title.Font = Enum.Font.GothamBold
+    title.TextSize = 18
+    title.TextXAlignment = Enum.TextXAlignment.Left
+    title.Parent = main
+    local g = Instance.new("UIGradient")
+    g.Color = ColorSequence.new(T.base, Color3.fromRGB(255, 255, 255))
+    g.Parent = title
+end
+
+-- Poignee de deplacement (zone de l'en-tete)
+local handle = Instance.new("Frame")
+handle.Size = UDim2.new(1, 0, 0, 100)
+handle.BackgroundTransparency = 1
+handle.ZIndex = 0
+handle.Parent = main
+makeDraggable(handle, main, syncShadow)
+
+-- Colonne de gauche : onglets
+local tabs = {}
+local tabDefs = {
+    {"MAIN", 130, 16}, {"RIG", 200, 16}, {"HAT ITEMS", 270, 16}, {"SETTINGS", 340, 16}, {"SUPPORTED CLIENTS", 400, 12},
+}
+for _, d in ipairs(tabDefs) do
+    local name, y, ts = d[1], d[2], d[3]
+    tabs[name] = newButton(main, UDim2.new(0, 150, 0, 45), UDim2.new(0, 10, 0, y), name, ts,
+        UDim2.new(0, 190, 0, 85), UDim2.new(0, -10, 0, y - 20), 1)
+end
+
+do
+    local sep = Instance.new("Frame")
+    sep.Size = UDim2.new(0, 2, 0, 205)
+    sep.Position = UDim2.new(0, 180, 0, 120)
+    sep.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+    sep.BackgroundTransparency = 0.7
+    sep.BorderSizePixel = 0
+    sep.Parent = main
+    local c = Instance.new("UICorner") c.CornerRadius = UDim.new(0, 1) c.Parent = sep
+end
+
+-- Profil (en bas a gauche)
+do
+    local avatar = Instance.new("ImageLabel")
+    avatar.Size = UDim2.new(0, 50, 0, 50)
+    avatar.Position = UDim2.new(0, 15, 1, -65)
+    avatar.BackgroundColor3 = T.dark
+    avatar.BorderSizePixel = 0
+    avatar.Parent = main
+    local c = Instance.new("UICorner") c.CornerRadius = UDim.new(1, 0) c.Parent = avatar
+    local s = Instance.new("UIStroke") s.Thickness = 2 s.Color = T.selStroke s.Transparency = 0.2 s.ApplyStrokeMode = Enum.ApplyStrokeMode.Border s.Parent = avatar
+    task.spawn(function()
+        local ok, img = pcall(function()
+            return Players:GetUserThumbnailAsync(LocalPlayer.UserId, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size100x100)
+        end)
+        if ok then avatar.Image = img end
+    end)
+
+    local nameL = Instance.new("TextLabel")
+    nameL.Size = UDim2.new(0, 120, 0, 20)
+    nameL.Position = UDim2.new(0, 75, 1, -58)
+    nameL.BackgroundTransparency = 1
+    nameL.Text = LocalPlayer.DisplayName
+    nameL.TextColor3 = Color3.fromRGB(255, 255, 255)
+    nameL.Font = Enum.Font.GothamBold
+    nameL.TextSize = 14
+    nameL.TextXAlignment = Enum.TextXAlignment.Left
+    nameL.TextTruncate = Enum.TextTruncate.AtEnd
+    nameL.Parent = main
+
+    local userL = Instance.new("TextLabel")
+    userL.Size = UDim2.new(0, 120, 0, 16)
+    userL.Position = UDim2.new(0, 75, 1, -38)
+    userL.BackgroundTransparency = 1
+    userL.Text = "@" .. LocalPlayer.Name
+    userL.TextColor3 = Color3.fromRGB(170, 170, 170)
+    userL.Font = Enum.Font.Gotham
+    userL.TextSize = 11
+    userL.TextXAlignment = Enum.TextXAlignment.Left
+    userL.TextTruncate = Enum.TextTruncate.AtEnd
+    userL.Parent = main
+end
+
+-- Boite de droite
+makeShadow(main, T.shadow, UDim2.new(0, 490, 0, 610), UDim2.new(0, 165, 0, 75), 0)
+local rightBox = Instance.new("Frame")
+rightBox.Name = "RightBox"
+rightBox.Size = UDim2.new(0, 440, 0, 560)
+rightBox.Position = UDim2.new(0, 190, 0, 100)
+rightBox.BackgroundColor3 = T.base
+rightBox.BorderSizePixel = 0
+rightBox.Parent = main
+do
+    local c = Instance.new("UICorner") c.CornerRadius = UDim.new(0, 12) c.Parent = rightBox
+    local g = Instance.new("UIGradient")
+    g.Color = ColorSequence.new({
+        ColorSequenceKeypoint.new(0, T.boxTop), ColorSequenceKeypoint.new(0.3, T.boxMid),
+        ColorSequenceKeypoint.new(0.7, T.boxLow), ColorSequenceKeypoint.new(1, T.dark),
+    })
+    g.Rotation = 90
+    g.Parent = rightBox
+    local s = Instance.new("UIStroke") s.Thickness = 2.5 s.Color = T.stroke s.Transparency = 0.3 s.ApplyStrokeMode = Enum.ApplyStrokeMode.Border s.Parent = rightBox
+end
+
+local pages = {}
+local function newPage(name, canvasHeight)
+    local p = Instance.new("ScrollingFrame")
+    p.Name = name .. "ScrollFrame"
+    p.Size = UDim2.new(1, -20, 1, -20)
+    p.Position = UDim2.new(0, 10, 0, 10)
+    p.BackgroundTransparency = 1
+    p.BorderSizePixel = 0
+    p.ScrollBarThickness = 8
+    p.ScrollBarImageColor3 = Color3.fromRGB(255, 255, 255)
+    p.ScrollBarImageTransparency = 0.65
+    p.CanvasSize = UDim2.new(0, 0, 0, canvasHeight)
+    p.ZIndex = 2
+    p.Visible = false
+    p.Parent = rightBox
+    pages[name] = p
+    return p
+end
+
+local lazyImages = {} -- miniatures chargees a la premiere ouverture de la page
+local currentPage
+local function showPage(name)
+    currentPage = name
+    for pageName, p in pairs(pages) do p.Visible = (pageName == name) end
+    for tabName, t in pairs(tabs) do t.set(tabName == name, 0.4) end
+    local list = lazyImages[name]
+    if list then
+        lazyImages[name] = nil
+        for _, e in ipairs(list) do
+            e.label.Image = "rbxthumb://type=Asset&id=" .. e.id .. "&w=150&h=150"
+        end
+    end
+end
+for name, t in pairs(tabs) do
+    t.button.MouseButton1Click:Connect(function() showPage(name) end)
+end
+
+----------------------------------------------------------------
+-- Onglet MAIN : scripts
+----------------------------------------------------------------
+do
+    local page = newPage("MAIN", 60 * #MAIN_SCRIPTS + 20)
+    local busy = false
+    for i, entry in ipairs(MAIN_SCRIPTS) do
+        local name, url = entry[1], entry[2]
+        local y = 60 * (i - 1)
+        local b = newButton(page, UDim2.new(0, 390, 0, 45), UDim2.new(0, 10, 0, y + 15), name, 12,
+            UDim2.new(0, 430, 0, 75), UDim2.new(0, -10, 0, y), 2)
+        b.button.MouseButton1Click:Connect(function()
+            if busy then return end
+            busy = true
+            b.set(true, 0.2)
+            task.spawn(function()
+                local ok = runScript(url)
+                notify(ok and ("Execute : " .. name) or ("Erreur : " .. name .. " (voir la console)"))
+                task.wait(0.3)
+                b.set(false, 0.5)
+                busy = false
+            end)
+        end)
+    end
+end
+
+----------------------------------------------------------------
+-- Onglets RIG et HAT ITEMS
+-- Mode "Put ... in chat" desactive : clic = copie l'ID.  active : clic = envoie "-gh ID" dans le chat.
+-- (les rigs utilisent -gh aussi). Clic sur le titre d'une categorie = tous les IDs en un message.
+----------------------------------------------------------------
+local function buildItemPage(pageName, kind, categories)
+    local total = 82
+    for _, cat in ipairs(categories) do total = total + 60 * #cat.items + 40 end
+    local page = newPage(pageName, total + 20)
+    local chatMode = false
+
+    local toggle = newButton(page, UDim2.new(0, 160, 0, 28), UDim2.new(0, 85, 0, 22), "Put " .. kind .. " in chat", 11,
+        UDim2.new(0, 180, 0, 52), UDim2.new(0, 75, 0, 8), 1)
+    local desc = Instance.new("TextLabel")
+    desc.Size = UDim2.new(0, 300, 0, 15)
+    desc.Position = UDim2.new(0, 50, 0, 54)
+    desc.BackgroundTransparency = 1
+    desc.Text = "OFF : copie l'ID  |  ON : envoie -gh (ID) dans le chat"
+    desc.TextColor3 = Color3.fromRGB(200, 200, 200)
+    desc.TextTransparency = 0.4
+    desc.Font = Enum.Font.Gotham
+    desc.TextSize = 9
+    desc.ZIndex = 3
+    desc.Parent = page
+    toggle.button.MouseButton1Click:Connect(function()
+        chatMode = not chatMode
+        toggle.set(chatMode, 0.3)
+    end)
+
+    lazyImages[pageName] = {}
+    local y = 82
+    for _, cat in ipairs(categories) do
+        local title = Instance.new("TextButton")
+        title.Size = UDim2.new(0, 340, 0, 35)
+        title.Position = UDim2.new(0, 10, 0, y)
+        title.BackgroundTransparency = 1
+        title.Text = cat.name
+        title.TextColor3 = Color3.fromRGB(255, 255, 255)
+        title.TextTransparency = 0.1
+        title.Font = Enum.Font.GothamBold
+        title.TextSize = 14
+        title.TextXAlignment = Enum.TextXAlignment.Left
+        title.ZIndex = 3
+        title.Parent = page
+
+        local ids = {}
+        for _, item in ipairs(cat.items) do table.insert(ids, item[2]) end
+        title.MouseButton1Click:Connect(function()
+            if chatMode then
+                notify("Envoi : " .. cat.name)
+                task.spawn(equipIds, ids)
+            else
+                notify(copyText(table.concat(ids, " ")) and ("IDs copies : " .. cat.name) or "setclipboard indisponible")
+            end
+        end)
+
+        for k, item in ipairs(cat.items) do
+            local itemName, id = item[1], item[2]
+            local rowY = y + 40 + 60 * (k - 1)
+            local b = newButton(page, UDim2.new(0, 330, 0, 45), UDim2.new(0, 10, 0, rowY), itemName, 11,
+                UDim2.new(0, 420, 0, 75), UDim2.new(0, -10, 0, rowY - 15), 2, {left = true})
+
+            local box = Instance.new("Frame")
+            box.Size = UDim2.new(0, 45, 0, 45)
+            box.Position = UDim2.new(0, 345, 0, rowY - 10)
+            box.BackgroundColor3 = T.base
+            box.BorderSizePixel = 0
+            box.ZIndex = 3
+            box.Parent = page
+            local c = Instance.new("UICorner") c.CornerRadius = UDim.new(0, 8) c.Parent = box
+            local g = Instance.new("UIGradient") g.Color = ColorSequence.new(T.thumb, T.dark) g.Rotation = 90 g.Parent = box
+            local s = Instance.new("UIStroke") s.Thickness = 1.5 s.Color = T.stroke s.Transparency = 0.4 s.ApplyStrokeMode = Enum.ApplyStrokeMode.Border s.Parent = box
+            local img = Instance.new("ImageLabel")
+            img.Name = "HatImage"
+            img.Size = UDim2.new(0.9, 0, 0.9, 0)
+            img.Position = UDim2.new(0.05, 0, 0.05, 0)
+            img.BackgroundTransparency = 1
+            img.ScaleType = Enum.ScaleType.Fit
+            img.ZIndex = 4
+            img.Parent = box
+            table.insert(lazyImages[pageName], {label = img, id = id})
+
+            b.button.MouseButton1Click:Connect(function()
+                if chatMode then
+                    b.label.Text = "Sent!"
+                    task.spawn(equipIds, {id})
+                else
+                    b.label.Text = copyText(tostring(id)) and "Copied!" or "setclipboard indisponible"
+                end
+                task.delay(1, function() b.label.Text = itemName end)
+            end)
+        end
+        y = y + 60 * #cat.items + 40
+    end
+end
+buildItemPage("RIG", "rig", RIG_SECTIONS)
+buildItemPage("HAT ITEMS", "hat", HAT_SECTIONS)
+
+----------------------------------------------------------------
+-- Onglet SETTINGS
+----------------------------------------------------------------
+-- Script integre "Anti hat fall" (texte recupere tel quel depuis l'original)
+local ANTI_HAT_FALL = [=====[
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local LocalPlayer = Players.LocalPlayer
+local StarterGui = game:GetService("StarterGui")
+StarterGui:SetCore("SendNotification",{Title="Onyx Hub",Text="Your hats are still here but that's how it works",Icon="rbxassetid://127836636930596"})
+if not getgenv().Network then
+    getgenv().Network = {BaseParts={};Velocity=Vector3.new(0,999,0);Output={Enabled=true;Prefix="[ONYX HUB] ";Send=function(Type,Output,BypassOutput) if typeof(Type)=="function" and (Type==print or Type==warn or Type==error) and typeof(Output)=="string" then if Network["Output"].Enabled==true or BypassOutput then Type(Network["Output"].Prefix..Output) end end end}}
+    Network.Output.Send(print,": Onyx Hub Network Loaded.")
+end
+local hats = {}
+for _,h in pairs(LocalPlayer.Character:GetChildren()) do
+    if h:IsA("Accessory") then
+        local hd = h.Handle
+        hd.AccessoryWeld:Destroy()
+        table.insert(Network.BaseParts, hd)
+        table.insert(hats, hd)
+    end
+end
+Network["PartOwnership"]={};Network["PartOwnership"]["Enabled"]=false
+Network["PartOwnership"]["Enable"]=coroutine.create(function()
+    if not Network["PartOwnership"]["Enabled"] then
+        Network["PartOwnership"]["Enabled"]=true
+        Network["PartOwnership"]["Connection"]=RunService.Heartbeat:Connect(function()
+            sethiddenproperty(LocalPlayer,"SimulationRadius",1/0)
+            for _,Part in pairs(Network.BaseParts) do
+                if Part:IsDescendantOf(workspace) then
+                    coroutine.wrap(function() Part.Velocity=Network.Velocity+Vector3.new(0,math.cos(tick()*10)/100,0) end)()
+                end
+            end
+        end)
+    end
+end)
+coroutine.resume(Network["PartOwnership"]["Enable"])
+]=====]
+
+do
+    local page = newPage("SETTINGS", 700)
+    local title = Instance.new("TextLabel")
+    title.Name = "SettingsTitle"
+    title.Size = UDim2.new(1, -20, 0, 40)
+    title.Position = UDim2.new(0, 10, 0, 10)
+    title.BackgroundTransparency = 1
+    title.Text = "SETTINGS"
+    title.TextColor3 = Color3.fromRGB(255, 255, 255)
+    title.TextTransparency = 0.1
+    title.Font = Enum.Font.GothamBold
+    title.TextSize = 20
+    title.ZIndex = 3
+    title.Parent = page
+
+    local function setHighlights(state, getTargets, name, fill, outline)
+        for _, h in ipairs(getTargets()) do
+            local existing = h:FindFirstChild(name)
+            if state and not existing then
+                local hl = Instance.new("Highlight")
+                hl.Name = name
+                hl.FillTransparency = fill
+                hl.OutlineColor = outline
+                hl.Parent = h
+            elseif not state and existing then
+                existing:Destroy()
+            end
+        end
+    end
+
+    local state = {}
+    local settings = {
+        {"Put perma death chat", function() sendToChat("-pd") end, true},
+        -- ESP : approximation (le code d'origine n'a pas pu etre relu en detail)
+        {"Onyx Esp Highlight", function(on)
+            local function targets()
+                local t = {}
+                for _, p in ipairs(Players:GetPlayers()) do
+                    if p ~= LocalPlayer and p.Character then table.insert(t, p.Character) end
+                end
+                return t
+            end
+            setHighlights(on, targets, "OnyxESP", 0.6, T.selBg)
+            if on then
+                genv.OnyxEspConn = Players.PlayerAdded:Connect(function(p)
+                    p.CharacterAdded:Connect(function(ch) task.wait(1) setHighlights(true, function() return {ch} end, "OnyxESP", 0.6, T.selBg) end)
+                end)
+            elseif genv.OnyxEspConn then
+                genv.OnyxEspConn:Disconnect()
+            end
+        end},
+        {"Lightning cannon white", function(on) genv.lightmode = on end},
+        {"Anti hat fall", function()
+            if genv.OnyxAntiHatFall then notify("Anti hat fall deja actif") return end
+            genv.OnyxAntiHatFall = true
+            local fn, err = loadstring(ANTI_HAT_FALL)
+            if fn then pcall(fn) else warn(err) end
+        end, true},
+        -- Self Outline : approximation
+        {"Self Outline", function(on)
+            setHighlights(on, function() return {LocalPlayer.Character} end, "OnyxSelfOutline", 1, Color3.fromRGB(255, 255, 255))
+        end},
+        -- Hat Collision : approximation (CanCollide sur les accessoires)
+        {"Hat Collision", function(on)
+            local function apply(ch)
+                for _, d in ipairs(ch:GetDescendants()) do
+                    if d:IsA("BasePart") and d.Parent and d.Parent:IsA("Accessory") then d.CanCollide = on end
+                end
+            end
+            if LocalPlayer.Character then apply(LocalPlayer.Character) end
+            if genv.OnyxHatColConn then genv.OnyxHatColConn:Disconnect() genv.OnyxHatColConn = nil end
+            if on then
+                genv.OnyxHatColConn = RunService.Stepped:Connect(function()
+                    if LocalPlayer.Character then apply(LocalPlayer.Character) end
+                end)
+            end
+        end},
+    }
+    for i, s in ipairs(settings) do
+        local name, action, oneShot = s[1], s[2], s[3]
+        local y = 60 * i
+        local b = newButton(page, UDim2.new(0, 390, 0, 45), UDim2.new(0, 10, 0, y + 15), name, 12,
+            UDim2.new(0, 430, 0, 75), UDim2.new(0, -10, 0, y), 2)
+        b.button.MouseButton1Click:Connect(function()
+            if oneShot then
+                b.set(true, 0.2)
+                task.spawn(function() action() task.wait(0.3) b.set(false, 0.5) end)
+            else
+                state[name] = not state[name]
+                b.set(state[name], 0.3)
+                local ok, err = pcall(action, state[name])
+                if not ok then warn("[Onyx Hub] " .. name .. " : " .. tostring(err)) end
+            end
+        end)
+    end
+end
+
+----------------------------------------------------------------
+-- Onglet SUPPORTED CLIENTS
+----------------------------------------------------------------
+do
+    local page = newPage("SUPPORTED CLIENTS", 200)
+    local l = Instance.new("TextLabel")
+    l.Size = UDim2.new(1, -20, 0, 120)
+    l.Position = UDim2.new(0, 10, 0, 20)
+    l.BackgroundTransparency = 1
+    l.TextWrapped = true
+    l.TextColor3 = Color3.fromRGB(255, 255, 255)
+    l.TextTransparency = 0.2
+    l.Font = Enum.Font.GothamBold
+    l.TextSize = 14
+    l.ZIndex = 3
+    local exec = (identifyexecutor and identifyexecutor()) or "inconnu"
+    l.Text = "SUPPORTED CLIENTS\n\nClient detecte : " .. tostring(exec) .. "\n\n(la liste d'origine n'a pas pu etre recuperee)"
+    l.Parent = page
+end
+
+----------------------------------------------------------------
+-- Pastille "Onyx Hub" (haut de l'ecran) : ouvre / ferme la fenetre
+----------------------------------------------------------------
+local pill = Instance.new("Frame")
+pill.Name = "ToggleFrame"
+pill.Size = UDim2.new(0, 130, 0, 32)
+pill.Position = UDim2.new(0.5, -65, 0, 14)
+pill.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+pill.BackgroundTransparency = 0.1
+pill.BorderSizePixel = 0
+pill.ZIndex = 100
+pill.Parent = gui
+do
+    local c = Instance.new("UICorner") c.CornerRadius = UDim.new(0, 10) c.Parent = pill
+    local g = Instance.new("UIGradient") g.Color = ColorSequence.new(Color3.fromRGB(70, 70, 70), Color3.fromRGB(0, 0, 0)) g.Rotation = 90 g.Parent = pill
+    local s = makeShadow(pill, Color3.fromRGB(0, 0, 0), UDim2.new(1, 30, 1, 30), UDim2.new(0, -15, 0, -15), 99)
+    s.ImageTransparency = 0.3
+    local icon = Instance.new("ImageLabel")
+    icon.Size = UDim2.new(0, 22, 0, 22)
+    icon.Position = UDim2.new(0, 8, 0.5, -11)
+    icon.BackgroundTransparency = 1
+    icon.Image = "rbxassetid://79761862161846"
+    icon.ScaleType = Enum.ScaleType.Fit
+    icon.ZIndex = 101
+    icon.Parent = pill
+    local t = Instance.new("TextLabel")
+    t.Size = UDim2.new(1, -40, 1, 0)
+    t.Position = UDim2.new(0, 36, 0, 0)
+    t.BackgroundTransparency = 1
+    t.Text = "Onyx Hub"
+    t.TextColor3 = Color3.fromRGB(255, 255, 255)
+    t.TextTransparency = 0.2
+    t.Font = Enum.Font.GothamBold
+    t.TextSize = 13
+    t.TextXAlignment = Enum.TextXAlignment.Left
+    t.ZIndex = 101
+    t.Parent = pill
+end
+local clicker = Instance.new("TextButton")
+clicker.Size = UDim2.new(1, 0, 1, 0)
+clicker.BackgroundTransparency = 1
+clicker.Text = ""
+clicker.ZIndex = 102
+clicker.Parent = pill
+
+local pillMoved = 0
+local pillDragging = makeDraggable(clicker, pill, function() pillMoved = pillMoved + 1 end)
+
+local isOpen = false
+local function setOpen(open)
+    isOpen = open
+    if open then
+        main.Visible = true
+        mainShadow.Visible = true
+        tween(main, 0.3, {GroupTransparency = 0})
+    else
+        tween(main, 0.25, {GroupTransparency = 1})
+        task.delay(0.26, function()
+            if not isOpen then main.Visible = false mainShadow.Visible = false end
+        end)
+    end
+end
+clicker.MouseButton1Click:Connect(function()
+    if pillMoved > 3 then pillMoved = 0 return end -- c'etait un glissement, pas un clic
+    pillMoved = 0
+    setOpen(not isOpen)
+end)
+
+----------------------------------------------------------------
+-- Animation
+----------------------------------------------------------------
+local t0 = 0
+RunService.RenderStepped:Connect(function(dt)
+    if not main.Visible then return end
+    t0 = t0 + dt
+    for _, s in ipairs(stars) do
+        local p = s.f.Position
+        local y = p.Y.Scale - s.sy * dt
+        local x = p.X.Scale + s.sx * dt + math.sin(t0 + s.sway) * 0.0004
+        if y < -0.02 then y = 1.02 x = math.random() end
+        s.f.Position = UDim2.new(x, 0, y, 0)
+    end
+end)
+
+showPage("MAIN")
+setOpen(true)
